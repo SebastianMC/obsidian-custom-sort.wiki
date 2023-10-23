@@ -9,7 +9,11 @@
 
 After installing the [Custom File Explorer Sorting](https://github.com/SebastianMC/obsidian-custom-sort#readme) obsidian plugin you can take an advantage of drag and drop to conveniently reorder items in Obsidian File Explorer. This functionality is available thanks to integration with Obsidian bookmarks feature. You actually reorder items in a dedicated bookmark group and the File Explorer can reflect that order.
 
-At the same time this feature doesn't interfere with amore advanced, config-driven automatic sorting capabilities. More details available in the home of [File Explorer Custom Sort](https://github.com/SebastianMC/obsidian-custom-sort#readme)
+At the same time this feature doesn't interfere with more advanced, config-driven automatic sorting capabilities of the plugin. More details available in the home of [File Explorer Custom Sort](https://github.com/SebastianMC/obsidian-custom-sort#readme)
+
+The basic simple drag and drop scenario looks like below. More advanced examples and step-by-step tutorial in subsequent sections of this page.
+
+![Drag and drop ordering simplest example](https://github.com/SebastianMC/obsidian-custom-sort/assets/23032356/25c997e3-c595-448c-a804-5fa9a66bae20)
 
 ## Example 1: ordering items in a subfolder (short example)
 
