@@ -3,7 +3,7 @@
 - Example 1: step by step ordering items in root folder
 - [Example 2: ordering items in a subfolder (short example)](https://github.com/SebastianMC/obsidian-custom-sort/wiki/How-to-order-items-in-File-Explorer-with-drag-and-drop%3F#12-example-2-ordering-items-in-a-subfolder-short-example)
 
-# 1. Example 1: step by step ordering items in root folder
+## 1. Example 1: step by step ordering items in root folder
 
 
 ## 2. Example 2: ordering items in a subfolder (short example)
