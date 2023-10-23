@@ -7,6 +7,6 @@ For more detailed instructions examine the step-by-step [Example 2]()
 
 ![Sorting of nested items video image](https://github.com/SebastianMC/obsidian-custom-sort/assets/23032356/7cb910e4-984d-4016-a353-6cd2288e83c8)
 
-#### Video
+#### Full quality video with play/pause controls
 
 https://github.com/SebastianMC/obsidian-custom-sort/assets/23032356/67d47d2a-2f4d-4c21-955d-5f70c72a42a8
