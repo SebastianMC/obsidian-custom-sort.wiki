@@ -1,7 +1,7 @@
 # Drag and drop sorting of items in File Explorer via Bookmarks integration
 ### Contents
-- Example 1: step by step ordering items in root folder
-- [Example 2: ordering items in a subfolder (short example)](https://github.com/SebastianMC/obsidian-custom-sort/wiki/How-to-order-items-in-File-Explorer-with-drag-and-drop%3F#12-example-2-ordering-items-in-a-subfolder-short-example)
+- [Example 1: step by step ordering items in root folder](https://github.com/SebastianMC/obsidian-custom-sort/wiki/How-to-order-items-in-File-Explorer-with-drag-and-drop%3F#1-example-1-step-by-step-ordering-items-in-root-folder)
+- [Example 2: ordering items in a subfolder (short example)](https://github.com/SebastianMC/obsidian-custom-sort/wiki/How-to-order-items-in-File-Explorer-with-drag-and-drop%3F#2-example-2-ordering-items-in-a-subfolder-short-example)
 
 ## 1. Example 1: step by step ordering items in root folder
 
