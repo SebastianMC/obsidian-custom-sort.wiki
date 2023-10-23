@@ -13,8 +13,4 @@ For more detailed instructions examine the step-by-step [Example 1 above](https:
 
 ![Sorting of nested items (1)](https://github.com/SebastianMC/obsidian-custom-sort/assets/23032356/51707b13-a1c2-4757-bff2-1ed1effd4651)
 
-
-![Sorting of nested items video image](https://github.com/SebastianMC/obsidian-custom-sort/assets/23032356/99749b6e-30b0-47c6-8e70-1baabd27a915)
-
-
 https://github.com/SebastianMC/obsidian-custom-sort/assets/23032356/67d47d2a-2f4d-4c21-955d-5f70c72a42a8
