@@ -1,5 +1,5 @@
 # Contents
-1. Drag and drop sorting of items in File Explorer via Bookmarks integration [abc](#xyz)
+1. Drag and drop sorting of items in File Explorer via Bookmarks integration [abc|#1. Drag and drop sorting of items in File Explorer via Bookmarks integration]
 
 1.1. Example 1: step by step ordering items in root folder
 
