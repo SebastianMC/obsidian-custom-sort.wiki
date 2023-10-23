@@ -1,5 +1,6 @@
 # Contents
 1. Drag and drop sorting of items in File Explorer via Bookmarks integration
+- [[my internal link|internal-ref]]
 
 1.1. Example 1: step by step ordering items in root folder
 
