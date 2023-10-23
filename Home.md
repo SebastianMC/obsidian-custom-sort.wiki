@@ -2,6 +2,6 @@ Welcome to the Obsidian plugin **custom-sort** wiki!
 
 [[How to order items in File Explorer with drag and drop?]]
 
-![Sorting of nested items](https://github.com/SebastianMC/obsidian-custom-sort/assets/23032356/faac0725-d459-4d5b-8819-4340c9910c58)
+![Drag and drop ordering simplest example](https://github.com/SebastianMC/obsidian-custom-sort/assets/23032356/25c997e3-c595-448c-a804-5fa9a66bae20)
 
 [[How to create or edit a multi‐line property in Obsidian?]]
