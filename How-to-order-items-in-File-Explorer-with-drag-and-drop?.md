@@ -14,7 +14,17 @@ For more detailed instructions examine the step-by-step [Example 2 below]()
 
 ## Example 2: step by step ordering items in root folder (long detailed example)
 
+### Step 1 (optional): open bookmarks in new tab for convenience
 
+### Step 2: bookmark folder items for sorting via context menu
 
+A dedicated group in bookmarks will be created to contain items for sorting
 
+### Step 3: drag and drop to reorder items
+
+### Step 4 variant A: apply the order via context menu
+
+### Step 4 variant B: apply the order via ribbon toggle button
+
+### Step 4 variant C: apply the order via command
 
