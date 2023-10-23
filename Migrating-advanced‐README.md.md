@@ -1,3 +1,9 @@
+This a copy of advanced‐README.md file from main github obsidian-custom sort repository.
+To be migrated here to wiki, updated and exposed instead to the original file.
+When completed, update the main github repo with a link to this file
+
+***
+
 # Advanced version of README.md for advanced users
 
 The [simplified README.md is here](https://github.com/SebastianMC/obsidian-custom-sort/blob/master/README.md)
