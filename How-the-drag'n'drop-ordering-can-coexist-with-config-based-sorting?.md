@@ -28,8 +28,8 @@ sorting-spec: |
               // Below go meeting notes, sorted by modification date (recent go first)
   /:files ...meeting notes
     > modified
-             // Below go notes which name start with a date in the format YYYY-MM-DD, ordered by creation date
-  /:files \[0-9]\[0-9]\[0-9]\[0-9]-\[0-9]\[0-9]-\[0-9]\[0-9]...
+             // Below go notes which name ends with a date in the format YYYY-MM-DD, ordered by creation date
+  /:files ...\[0-9]\[0-9]\[0-9]\[0-9]-\[0-9]\[0-9]-\[0-9]\[0-9]
     > created
 
   Archive        // Archive folder and Daily notes folder go in the bottom
