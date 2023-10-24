@@ -45,3 +45,9 @@ The inline comments explain the sorting configuration sections
 The resulting order in demo vault could look like:
 
 <img width="755" src="https://github.com/SebastianMC/obsidian-custom-sort/assets/23032356/8ee308bd-172c-4929-a46a-48aa986f364e"></img>
+
+You can download the presented [Demo vault  1.zip](https://github.com/SebastianMC/obsidian-custom-sort/files/13127210/Demo.vault.1.zip), unpack and examine it locally
+> IMPORTANT!
+> To make the demo vault work after download, install and enable the two community plugins (they were intentionally excluded from the download)
+> 1. **custom-sort**  <--- required for the custom sorting mechanics
+> 2. **dataview**     <--- optional, it is used inside the note "Recent notes" to generate tables of recently modified and created notes
