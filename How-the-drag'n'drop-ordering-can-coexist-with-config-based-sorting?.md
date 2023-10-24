@@ -20,19 +20,21 @@ An advanced example is to let bookmarks drag'n'drop control some files and folde
 ---
 sorting-spec: |
   target-folder: /
-  Recent notes   // A special note containing list of recently modified and created notes - stays pinned in the top
-  Inbox          // Folder for notes and data requiring closer examination - let it stay in the top as well
+              // A special note containing list of recently modified and created notes - stays pinned in the top
+  Recent notes   
+              // Folder for notes and data requiring closer examination - let it stay in the top as well
+  Inbox          
               // Then go files driven by the bookmarks drag'n'drop feature
   bookmarked:
     < by-bookmarks-order
               // Below go meeting notes, sorted by modification date (recent go first)
   /:files ...meeting notes
     > modified
-             // Below go notes which name ends with a date in the format YYYY-MM-DD, ordered by creation date
+              // Below go notes which name ends with a date in the format YYYY-MM-DD, ordered by creation date
   /:files ...\[0-9]\[0-9]\[0-9]\[0-9]-\[0-9]\[0-9]-\[0-9]\[0-9]
     > created
-
-  Archive        // Archive folder and Daily notes folder go in the bottom
+              // Archive folder and Daily notes folder go in the bottom
+  Archive        
   Daily notes
 ---
 ```
