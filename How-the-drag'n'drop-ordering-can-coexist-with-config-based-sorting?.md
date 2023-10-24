@@ -42,4 +42,6 @@ sorting-spec: |
 ```
 The inline comments explain the sorting configuration sections
 
+The resulting order in demo vault could look like:
 
+<img width="755" src="https://github.com/SebastianMC/obsidian-custom-sort/assets/23032356/8ee308bd-172c-4929-a46a-48aa986f364e"></img>
