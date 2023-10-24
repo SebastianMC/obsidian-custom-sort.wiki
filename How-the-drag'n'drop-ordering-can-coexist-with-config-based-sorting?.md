@@ -25,9 +25,11 @@ sorting-spec: |
               // Folder for notes and data requiring closer examination - let it stay in the top as well
   Inbox          
               // Then go files driven by the bookmarks drag'n'drop feature
+  ↓ Items...
   bookmarked:
     < by-bookmarks-order
               // Below go meeting notes, sorted by modification date (recent go first)
+  ↑ Items...
   /:files ...meeting notes
     > modified
               // Below go folders which name ends with a date in the format YYYY-MM-DD, ordered by creation date
